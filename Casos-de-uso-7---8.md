@@ -59,34 +59,45 @@ III.	La fase se cierra sin ser reiniciada.<br>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Breve descripción</b></span></td>
-    <td></td>
+    <td>Define la navegación desde una fase a una fase antecesora.</td>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Flujo de eventos</b></span></td>
-    <td></td>
+    <td>Permite al usuario poder devolverse de una fase lista para ejecutarse a una fase antecesora. </td>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Flujo básico</b></span></td>
-    <td></td>
+    <td>1.	El usuario selecciona la opción de volver a la fase anterior.<br>
+        2.	El sistema arroja un mensaje que pide confirmación para volver a la anterior fase.<br>
+        3.	El sistema ubica al usuario a una fase anterior.<br>
+</td>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Flujos alternativos</b></span></td>
-    <td></td>
+    <td>1.<br>
+           I.	El usuario no tiene la necesidad de volver a una fase ya ejecutada.<br>
+           II.	El usuario termina las fases de un experimento sin necesidad de regresar entre fases. <br>
+        2.<br>
+           I.	El usuario selecciona la opción de regresar a la anterior fase.<br>
+           II.	El sistema arroja un mensaje de confirmación para redirigir al usuario a la anterior fase.<br>
+           III.	El usuario cancela la opción de retornar a la fase anterior ya ejecutada y permanece en la fase actual. 
+          <br>
+</td>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Requisitos especiales</b></span></td>
-    <td></td>
+    <td>Tener ya una fase ejecutada.</td>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Condiciones previas</b></span></td>
-    <td></td>
+    <td>Haber ejecutado una  fase completa.</td>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Condiciones posteriores</b></span></td>
-    <td></td>
+    <td>Realizar de manera correcta el retorno a la anterior fase ejecutada.</td>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Puntos de ampliación</b></span></td>
-    <td></td>
+    <td>CU-006 Ejecutar fase</td>
   </tr>
 </table>
