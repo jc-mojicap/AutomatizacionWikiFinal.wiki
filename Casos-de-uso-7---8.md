@@ -40,7 +40,7 @@
 <table>
   <tr>
     <td><span style="font-weight:700"><b>Código y Nombre de caso de uso</b></span></td>
-    <td>CU-00X Nombre caso de uso</td>
+    <td>CU-008 Devolver Fase</td>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Breve descripción</b></span></td>
