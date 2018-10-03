@@ -4,7 +4,7 @@
     <th>CU-00X Nombre caso de uso</th>
   </tr>
   <tr>
-    <td><span style="font-weight:700">Breve descripción</span></td>
+    <td><span style="font-weight:700"><b>Breve descripción</b></span></td>
     <td></td>
   </tr>
   <tr>
