@@ -1,5 +1,3 @@
-caso de uso 4
-
 <table>
   <tr>
     <th><span style="font-weight:700">Código y Nombre de caso de uso</span></th>
@@ -60,6 +58,64 @@ caso de uso 4
   <tr>
     <td><span style="font-weight:700"><b>Condiciones posteriores</b></span></td>
     <td>La fase queda registrada en el sistema junto con su configuración</td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Puntos de ampliación</b></span></td>
+    <td>No aplica</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th><span style="font-weight:700">Código y Nombre de caso de uso</span></th>
+    <th>CU-005 Ejecutar experimento</th>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Breve descripción</b></span></td>
+    <td>Define el proceso de ejecución del experimento</td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Flujo de eventos</b></span></td>
+    <td>El actor inicia el proceso de ejecución del experimento mediante la interacción con la aplicación </td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Flujo básico</b></span></td>
+    <td>
+      <ol>
+        <li>El usuario selecciona la opción de inicio de ejecución de experimento</li>
+        <li>El sistema valida la configuración del experimiento, proceso que consiste en verificar que exista al menos una 
+        fase y que esta tenga al menos dos ensayos y un conjunto de estímulos con al menos 4 elementos asociados en cada 
+        ensayo. 
+       </li>
+        <li>En caso de superar las verificaciones, desencadena el inicio del experimento, solicitando la selección de grupo y datos del sujeto.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Flujos alternativos</b></span></td>
+    <td>
+      <ol>
+        <li>
+          <ol>
+            <li>El usuario intenta ejecutar el experimento </li>
+            <li>El sistema verifica la configuración del experimento y encuentra que es incorrecta.</li>
+            <li>El sistema muestra un mensaje informando al usuario que hay información faltante o no diligenciada y ejecuta la operación de inicio del experimento.</li>
+          </ol>
+        </li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Requisitos especiales</b></span></td>
+    <td>El usuario tiene autorización para iniciar la ejecución del experimento.</td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Condiciones previas</b></span></td>
+    <td>El usuario seleccionó la opción de inicio de ejecución del experimento</td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Condiciones posteriores</b></span></td>
+    <td>Se da inicio a la ejecución del experimento</td>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Puntos de ampliación</b></span></td>
