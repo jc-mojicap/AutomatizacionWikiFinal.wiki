@@ -122,3 +122,59 @@
     <td>No aplica</td>
   </tr>
 </table>
+
+
+<table>
+  <tr>
+    <th><span style="font-weight:700">Código y Nombre de caso de uso</span></th>
+    <th>CU-006 Ejecutar fase</th>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Breve descripción</b></span></td>
+    <td>Define el proceso de ejecución de una fase dentro de un experimento</td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Flujo de eventos</b></span></td>
+    <td>El actor desencadena la ejecución de una fase dentro del experimiento </td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Flujo básico</b></span></td>
+    <td>
+      <ol>
+        <li>Con el experimento iniciado, el sistema ejecuta automáticamente la primera fase de ensayos de acuerdo con la configuración existente previamente verificada.</li>
+        <li>El usuario interactúa con la aplicación en la fase iniciada, asociando un estímulo inicial con otro dentro de un conjunto de estímulos posibles, tantos ensayos tenga la fase.</li>
+
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Flujos alternativos</b></span></td>
+    <td>
+      <ol>
+        <li>
+          <ol>
+            <li>El usuario falla en la asociación de estimulos  </li>
+            <li>El sistema verifica la configuración del experimento y encuentra que es incorrecta.</li>
+            <li>El sistema muestra un mensaje informando al usuario que hay información faltante o no diligenciada y ejecuta la operación de inicio del experimento.</li>
+          </ol>
+        </li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Requisitos especiales</b></span></td>
+    <td>El usuario tiene autorización para iniciar la ejecución del experimento.</td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Condiciones previas</b></span></td>
+    <td>El usuario seleccionó la opción de inicio de ejecución del experimento</td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Condiciones posteriores</b></span></td>
+    <td>Se da inicio a la ejecución del experimento</td>
+  </tr>
+  <tr>
+    <td><span style="font-weight:700"><b>Puntos de ampliación</b></span></td>
+    <td>No aplica</td>
+  </tr>
+</table>
