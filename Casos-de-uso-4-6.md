@@ -143,7 +143,6 @@
       <ol>
         <li>Con el experimento iniciado, el sistema ejecuta automáticamente la primera fase de ensayos de acuerdo con la configuración existente previamente verificada.</li>
         <li>El usuario interactúa con la aplicación en la fase iniciada, asociando un estímulo inicial con otro dentro de un conjunto de estímulos posibles, tantos ensayos tenga la fase.</li>
-
       </ol>
     </td>
   </tr>
