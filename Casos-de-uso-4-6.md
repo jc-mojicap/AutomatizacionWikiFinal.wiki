@@ -154,8 +154,8 @@
         <li>
           <ol>
             <li>El usuario falla en la asociación de estimulos  </li>
-            <li>El sistema verifica la configuración del experimento y encuentra que es incorrecta.</li>
-            <li>El sistema muestra un mensaje informando al usuario que hay información faltante o no diligenciada y ejecuta la operación de inicio del experimento.</li>
+            <li>El sistema reinicia la fase o redirecciona (devuelve) al usuario a una fase previa.</li>
+            <li>El sistema muestra un mensaje informando al usuario que se ha superado el número máximo de intentos y ejecuta la operación de reinicio de fase o redirección a fase previa.</li>
           </ol>
         </li>
       </ol>
@@ -167,11 +167,11 @@
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Condiciones previas</b></span></td>
-    <td>El usuario seleccionó la opción de inicio de ejecución del experimento</td>
+    <td>El usuario seleccionó la opción de inicio de ejecución del experimento, se superó el proceso de verificación y la fase inició permitiendo la interacción con el usuario en cada ensayo.</td>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Condiciones posteriores</b></span></td>
-    <td>Se da inicio a la ejecución del experimento</td>
+    <td>Se da inicio a la ejecución de la fase y el actor interactua con la aplicación asociando los estímulos en cada ensayo.</td>
   </tr>
   <tr>
     <td><span style="font-weight:700"><b>Puntos de ampliación</b></span></td>
