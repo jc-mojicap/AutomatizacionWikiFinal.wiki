@@ -153,7 +153,7 @@
       <ol>
         <li>
           <ol>
-            <li>El usuario falla en la asociación de estimulos  </li>
+            <li>El usuario falla en la asociación de estimulos repetidas veces.  </li>
             <li>El sistema reinicia la fase o redirecciona (devuelve) al usuario a una fase previa.</li>
             <li>El sistema muestra un mensaje informando al usuario que se ha superado el número máximo de intentos y ejecuta la operación de reinicio de fase o redirección a fase previa.</li>
           </ol>
